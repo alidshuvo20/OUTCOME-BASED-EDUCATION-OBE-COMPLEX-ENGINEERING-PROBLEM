@@ -1,0 +1,5 @@
+Test,Null Hypothesis,Test Statistic,p-value,Decision (alpha=0.05)
+One-sample t-test (Charges vs 12000),mu = 12000,3.8374,0.00013,Reject H0
+One-sample proportion z-test (Smoker vs 0.20),p = 0.20,0.4374,0.661812,Fail to reject H0
+Two-sample Welch t-test (Charges Smoker vs Non-smoker),mu_smoker = mu_nonsmoker,32.7519,0.0,Reject H0
+Two-sample Welch t-test (BMI Male vs Female),mu_male = mu_female,1.697,0.089924,Fail to reject H0

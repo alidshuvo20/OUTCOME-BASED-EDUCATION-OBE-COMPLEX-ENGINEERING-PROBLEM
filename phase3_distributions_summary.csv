@@ -1,0 +1,6 @@
+Random Variable,Distribution,Expectation,Variance,Probability Example
+Smoker (Bernoulli),Bernoulli,0.2048,0.1628,P(Smoker)=0.2048
+Smokers in 10 (X),"Binomial(n=10, p=0.2048)",2.0478,1.6285,P(X>=3)=0.3367
+Trials to first smoker,Geometric,4.8832,18.9625,P(T=3)=0.1295
+Charges (Y),Exponential(lambda=0.000075),13270.42,176104107.1,P(Y>20000)=0.2215
+BMI (W),"Normal(mu=30.66, sigma=6.10)",30.66,37.19,P(W>35)=0.2385
