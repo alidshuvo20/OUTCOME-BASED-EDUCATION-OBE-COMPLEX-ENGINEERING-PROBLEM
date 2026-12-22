@@ -1,0 +1,36 @@
+name: STA281 Project Check
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  run-project:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install libraries
+        run: pip install pandas numpy matplotlib scipy
+
+      - name: Run Phase 1
+        run: python phase1.py
+
+      - name: Run Phase 2
+        run: python phase2.py
+
+      - name: Run Phase 3
+        run: python phase3.py
+
+      - name: Run Phase 4
+        run: python phase4.py
+
+      - name: Build corrected report and slides
+        run: python finalize_all_corrected.py
+
+      - name: Build final HTML with charts
+        run: python final_pdf_builder.py
