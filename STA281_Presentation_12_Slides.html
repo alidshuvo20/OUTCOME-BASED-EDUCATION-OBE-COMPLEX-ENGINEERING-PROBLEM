@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>STA281 12-Slide Presentation</title>
+<style>
+.slide { border: 2px solid #1a3c6e; border-radius: 8px; padding: 24px; margin: 24px auto; max-width: 900px; page-break-after: always; background: #fafcff; font-family: Arial; }
+.slide h2 { color: #1a3c6e; margin-top: 0; }
+.slide p { font-size: 18px; line-height: 1.6; }
+</style></head><body>
+<div class="slide"><h2>Slide 1: Title</h2><p>Statistical Analysis and Probabilistic Modeling of a Real-World Dataset<br>Dataset: Medical Cost Personal Dataset (Insurance)<br>STA281 — Fall 2026<br>Group Members: [Add Names & IDs]</p></div>
+<div class="slide"><h2>Slide 2: Problem & Research Question</h2><p>How do age, BMI, and smoking status relate to insurance charges?<br>Claim: Smokers have significantly higher charges than non-smokers.</p></div>
+<div class="slide"><h2>Slide 3: Dataset & Variables</h2><p>1338 customers × 7 columns, 0 missing values<br>Categorical: sex, smoker, region<br>Quantitative: age, bmi, children, charges<br>Source: Kaggle/GitHub stedy insurance.csv (no PII)</p></div>
+<div class="slide"><h2>Slide 4: Phase 1 — Descriptive Summary</h2><p>Smokers: 20.48% (274), Non-smokers: 79.52% (1064)<br>Charges mean = 13,270.42, median = 9,382.03, SD = 12,110.01<br>Skewness = 1.516 (right-skewed); 107 outliers (|z| > 2)</p></div>
+<div class="slide"><h2>Slide 5: Phase 1 — Charts</h2><p>Bar chart: Smoker frequency<br>Pie chart: Sex distribution<br>Histogram + Frequency polygon + Ogive: Charges<br>Box plots show clear smoker vs non-smoker cost gap</p></div>
+<div class="slide"><h2>Slide 6: Phase 2 — Correlation & Regression</h2><p>Age vs Charges: r = 0.2990 (weak positive)<br>BMI vs Charges: r = 0.1983<br>Regression: charges = 3165.89 + 257.72 × age<br>R² = 0.0894 (age explains only 8.94% of variation)</p></div>
+<div class="slide"><h2>Slide 7: Phase 2 — Probability & Bayes</h2><p>P(Smoker) = 0.2048, P(BMI≥30) = 0.5284, P(High charges) = 0.3139<br>P(Smoker ∩ BMI≥30) ≈ P(Smoker)×P(BMI≥30) (approx independent)<br>Bayes: P(Smoker | High charges) = 0.6500 (65% of high-cost customers are smokers)</p></div>
+<div class="slide"><h2>Slide 8: Phase 3 — Distributions</h2><p>Binomial (n=10, p=0.2048): E(X)=2.05, P(X≥3)=0.3367<br>Geometric: mean trials to first smoker = 4.88<br>Exponential (charges): P(Y≤10000)≈0.5293<br>Normal (BMI): mean 30.66, SD 6.10; P(BMI>35)=0.2385 vs empirical 0.2362</p></div>
+<div class="slide"><h2>Slide 9: Phase 3 — CLT</h2><p>1000 samples of n=30 from skewed charges<br>Mean of sample means = 13,316.16 (population mean 13,270.42)<br>Observed SE = 2249.24 vs theoretical σ/√n = 2210.98<br>Sample means become approximately normal (CLT verified)</p></div>
+<div class="slide"><h2>Slide 10: Phase 4 — CIs & Tests</h2><p>95% CI mean charges: (12620.95, 13919.89)<br>95% CI smoker proportion: (0.1832, 0.2264)<br>One-sample t (charges vs 12000): t=3.8374, p=0.0001 → Reject H0<br>Proportion test (smoker vs 0.20): z=0.4374, p=0.6618 → Fail to reject H0</p></div>
+<div class="slide"><h2>Slide 11: Phase 4 — Key Finding</h2><p>Smoker mean charges = 32,050.23 vs Non-smoker = 8,434.27<br>Welch t = 32.7519, p < 0.0001 → Reject H0<br>Smokers pay +23,615.96 (+280%) more on average<br>Male vs Female BMI: t=1.6970, p=0.0899 → no significant difference</p></div>
+<div class="slide"><h2>Slide 12: Recommendations & Conclusion</h2><p>Smoking status is the strongest cost driver<br>Age alone is weak (R²=8.94%) — use multiple factors<br>Target smoking-cessation programs for ~20% smoker segment<br>Limitations: observational data (no causation), skewed charges, single-variable regression<br>Thank you — Questions / Viva</p></div>
+</body></html>
